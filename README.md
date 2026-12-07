@@ -1,6 +1,6 @@
 # Hi there, I'm Swadhin Chandra Dey 👋
 
-### Computer Science Student | AI & Machine Learning Enthusiast | Aspiring Researcher
+### Computer Science Engineering Student | AI & Machine Learning Enthusiast | Aspiring Researcher
 
 I'm a Computer Science and Engineering student at **Daffodil International University (DIU), Bangladesh**, passionate about programming, artificial intelligence, and research.
 
