@@ -25,6 +25,11 @@ My interests include **Artificial Intelligence, Machine Learning, Deep Learning,
 ### 💻 Programming Languages
 - Python
 - Java
+- C
+- C++
+- HTML
+- CSS
+- Linux
 
 ### 🤖 AI, Machine Learning & Deep Learning
 - PyTorch
