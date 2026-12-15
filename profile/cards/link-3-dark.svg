@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290" height="86" viewBox="0 0 290 86" role="img" aria-labelledby="title desc">
   <title id="title">Facebook contact link</title><desc id="desc">Animated square-grid GitHub profile card for SWADHIN.</desc>
-
+  
   <style>
     text { font-family: JetBrains Mono, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
     .sq { transform-box: fill-box; transform-origin: center; animation: square-cycle 12s linear infinite; animation-delay: var(--delay, 0s); }
@@ -44,10 +44,10 @@
     }
   </style>
   <rect width="290" height="86" rx="12" fill="#0A140D" stroke="#1B2E1F" stroke-width="2"/>
-
+  
     <rect x="12" y="12" width="266" height="62" rx="10" fill="#0A140D" stroke="#1B2E1F"/>
     <g class="pop" style="--delay:0.60s"><svg x="23" y="19" width="38" height="38" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z" fill="#6EF59B"/></svg></g>
     <text x="78" y="52" fill="#EEF8F0" font-size="14">Facebook</text>
     <rect x="239" y="37" width="8" height="8" rx="2" fill="#22C55E"/>
-
+  
 </svg>
