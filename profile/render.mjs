@@ -548,9 +548,11 @@ function renderFooter(theme) {
 }
 
 function picture(name, alt, width = '100%') {
-  return `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg"><img src="profile/cards/${name}-light.svg" width="${width}" alt="${esc(alt)}" style="display:block;width:${width};height:auto"></picture>`;
+  const style = `display:block;width:${width};height:auto`;
+  const dark = `<img src="profile/cards/${name}-dark.svg#gh-dark-mode-only" width="${width}" alt="${esc(alt)}" style="${style}">`;
+  const light = `<img src="profile/cards/${name}-light.svg#gh-light-mode-only" width="${width}" alt="${esc(alt)}" style="${style}">`;
+  return dark + light;
 }
-
 function linkedPicture(name, alt, url, width = '100%') {
   return `<a href="${esc(url)}">${picture(name, alt, width)}</a>`;
 }
