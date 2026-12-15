@@ -1,134 +1,38 @@
-# Hi there, I'm Swadhin Chandra Dey 👋
+# SWADHIN
 
-### Computer Science and Engineering Student | AI & Machine Learning Enthusiast | Aspiring Researcher
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="SWADHIN — CSE student, AI and Machine Learning enthusiast, aspiring researcher in Bangladesh" style="display:block;width:100%;height:auto"></picture></p>
 
-I'm a Computer Science and Engineering student at **Daffodil International University (DIU), Bangladesh**, passionate about programming, artificial intelligence, and research.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About Swadhin shown as a git commit history" style="display:block;width:100%;height:auto"></picture></p>
 
-My interests include **Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, and Explainable AI**. I enjoy exploring new technologies, experimenting with machine learning models, and applying computational approaches to real-world problems.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/divider-dark.svg"><img src="profile/cards/divider-light.svg" width="100%" alt="Animated green square divider" style="display:block;width:100%;height:auto"></picture></p>
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/interests-dark.svg"><img src="profile/cards/interests-light.svg" width="100%" alt="Research interests: Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision and Explainable AI" style="display:block;width:100%;height:auto"></picture></p>
 
-## 🚀 About Me
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/divider-dark.svg"><img src="profile/cards/divider-light.svg" width="100%" alt="Animated green square divider" style="display:block;width:100%;height:auto"></picture></p>
 
-- 🎓 Studying Computer Science and Engineering at Daffodil International University.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 🔬 Exploring research in Deep Learning and Computer Vision.
-- 🌱 Learning about CNNs, Vision Transformers, and Explainable AI.
-- 💻 Building practical projects and improving my programming skills.
-- 📊 Working with image datasets and machine learning experiments.
-- 📚 Always learning, experimenting, and developing new ideas.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Sixteen technology and development tools" style="display:block;width:100%;height:auto"></picture></p>
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/divider-dark.svg"><img src="profile/cards/divider-light.svg" width="100%" alt="Animated green square divider" style="display:block;width:100%;height:auto"></picture></p>
 
-## 🛠️ Technologies & Tools
+<table width="100%" role="presentation"><tr><td width="49%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="100%" alt="GitHub statistics: commits, pull requests, issues, stars and repositories" style="display:block;width:100%;height:auto"></picture></td><td width="49%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="100%" alt="Programming language percentage grid" style="display:block;width:100%;height:auto"></picture></td></tr></table>
 
-### 💻 Programming Languages
-- Python
-- Java
-- C
-- C++
-- HTML
-- CSS
-- Linux
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/divider-dark.svg"><img src="profile/cards/divider-light.svg" width="100%" alt="Animated green square divider" style="display:block;width:100%;height:auto"></picture></p>
 
-### 🤖 AI, Machine Learning & Deep Learning
-- PyTorch
-- NumPy
-- Pandas
-- Matplotlib
-- timm (PyTorch Image Models)
-- Grad-CAM
-- Convolutional Neural Networks (CNNs)
-- Vision Transformers (ViT)
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="GitHub contribution calendar, current streak and longest streak" style="display:block;width:100%;height:auto"></picture></p>
 
-### 🔬 Computer Vision & Research
-- Image Classification
-- Explainable Artificial Intelligence (XAI)
-- Model Evaluation and Performance Analysis
-- Data Visualization
-- Deep Learning Model Training
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/divider-dark.svg"><img src="profile/cards/divider-light.svg" width="100%" alt="Animated green square divider" style="display:block;width:100%;height:auto"></picture></p>
 
-### 🔧 Development Tools & Platforms
-- Git
-- GitHub
-- Kaggle
-- Jupyter Notebook
-- Visual Studio Code (VS Code)
-- Overleaf (LaTeX)
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><img src="profile/cards/projects-heading-light.svg" width="100%" alt="Projects — four recently updated public repositories" style="display:block;width:100%;height:auto"></picture></p>
 
-### ☁️ Computing Environment
-- Python Development Environment
-- Kaggle Notebooks
-- GPU-based Model Training
-- CUDA-enabled Deep Learning Workflows
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-empty-dark.svg"><img src="profile/cards/projects-empty-light.svg" width="100%" alt="Repository data has not been fetched yet" style="display:block;width:100%;height:auto"></picture></p>
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/divider-dark.svg"><img src="profile/cards/divider-light.svg" width="100%" alt="Animated green square divider" style="display:block;width:100%;height:auto"></picture></p>
 
-## 🔬 Research Interests
+<table width="100%" role="presentation"><tr><td width="23%" valign="top"><a href="https://www.linkedin.com/in/swadhin-chandra-dey/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" width="100%" alt="LinkedIn profile link" style="display:block;width:100%;height:auto"></picture></a></td><td width="23%" valign="top"><a href="https://github.com/swadhindey365"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" width="100%" alt="GitHub profile link" style="display:block;width:100%;height:auto"></picture></a></td><td width="23%" valign="top"><a href="https://www.facebook.com/SwadhinChandraDey01"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" width="100%" alt="Facebook profile link" style="display:block;width:100%;height:auto"></picture></a></td><td width="23%" valign="top"><a href="mailto:swadhindey365@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" width="100%" alt="Email profile link" style="display:block;width:100%;height:auto"></picture></a></td></tr></table>
 
-I'm particularly interested in applying Artificial Intelligence and Deep Learning to real-world problems.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/divider-dark.svg"><img src="profile/cards/divider-light.svg" width="100%" alt="Animated green square divider" style="display:block;width:100%;height:auto"></picture></p>
 
-My research interests include:
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="Git push origin main — Everything up-to-date" style="display:block;width:100%;height:auto"></picture></p>
 
-- Convolutional Neural Networks (CNNs).
-- Vision Transformers and modern deep learning architectures.
-- Computer Vision and image classification.
-- Explainable Artificial Intelligence (XAI).
-- Grad-CAM and visual model interpretability.
-- Plant and vegetable classification using field images.
-- Comparative analysis of deep learning architectures.
-- Model performance evaluation and statistical analysis.
-- Reproducible machine learning experiments.
 
----
-
-## 📌 Current Research & Learning
-
-Currently exploring computer vision and deep learning applications, particularly plant and vegetable classification using field-collected images.
-
-My research-related activities include:
-
-- Comparing CNN-based and Transformer-based architectures.
-- Experimenting with ResNet, DenseNet, EfficientNet, ViT, and Swin Transformer.
-- Investigating explainability techniques for image classification.
-- Evaluating model performance using different classification metrics.
-- Learning scientific research methodology and academic paper preparation.
-
----
-
-## 🎯 Current Focus
-
-- Strengthening Python and Java programming skills.
-- Developing practical Machine Learning and Deep Learning projects.
-- Exploring modern CNN and Transformer architectures.
-- Improving computer vision and image processing skills.
-- Learning research methodology and scientific paper writing.
-- Building reproducible and well-documented projects.
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=swadhindey365&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="Swadhin's GitHub Statistics" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swadhindey365&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most Used Languages" />
-</p>
-
----
-
-## 🌐 Connect With Me
-
-I'm always interested in connecting with students, developers, researchers, and technology enthusiasts. Feel free to reach out!
-
-- **GitHub:** [github.com/swadhindey365](https://github.com/swadhindey365)
-- **LinkedIn:** [linkedin.com/in/swadhin-chandra-dey](https://www.linkedin.com/in/swadhin-chandra-dey/)
-- **Kaggle:** [kaggle.com/swadhindey27](https://www.kaggle.com/swadhindey27)
-
----
-
-<p align="center">
-  <i>"Learning continuously, building consistently, and turning ideas into reality."</i>
-</p>
+<!-- Generated by profile/render.mjs. Edit profile/config.json, not this file. -->
