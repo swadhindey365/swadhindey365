@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="120" viewBox="0 0 1280 120" role="img" aria-labelledby="title desc">
   <title id="title">Projects</title><desc id="desc">Animated square-grid GitHub profile card for SWADHIN.</desc>
-
+  
   <style>
     text { font-family: JetBrains Mono, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
     .sq { transform-box: fill-box; transform-origin: center; animation: square-cycle 12s linear infinite; animation-delay: var(--delay, 0s); }
@@ -44,10 +44,10 @@
     }
   </style>
   <rect width="1280" height="120" rx="12" fill="#0A140D" stroke="#1B2E1F" stroke-width="2"/>
-
+  
     <text x="42" y="52" fill="#EEF8F0" font-size="21" >PROJECTS</text>
     <text x="42" y="80" fill="#8FAE97" font-size="12" >Four recently updated public repositories · live from the GitHub API</text>
     <rect x="1113" y="45" width="123" height="24" rx="6" fill="#166B34" opacity=".55"/>
     <text x="1125" y="61" fill="#EEF8F0" font-size="10" letter-spacing=".8">RECENT WORK</text>
-
+  
 </svg>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="166" viewBox="0 0 1280 166" role="img" aria-labelledby="title desc">
   <title id="title">Projects awaiting repository data</title><desc id="desc">Animated square-grid GitHub profile card for SWADHIN.</desc>
-
+  
   <style>
     text { font-family: JetBrains Mono, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
     .sq { transform-box: fill-box; transform-origin: center; animation: square-cycle 12s linear infinite; animation-delay: var(--delay, 0s); }
@@ -44,9 +44,9 @@
     }
   </style>
   <rect width="1280" height="166" rx="12" fill="#F3F8F1" stroke="#CFE3D2" stroke-width="2"/>
-
+  
     <rect x="32" y="30" width="1216" height="106" rx="10" fill="#E8F1E8" stroke="#CFE3D2" stroke-dasharray="5 6"/>
     <text x="58" y="72" fill="#0B1F10" font-size="14" letter-spacing="1">NO REPOSITORY DATA FETCHED YET</text>
     <text x="58" y="103" fill="#52705A" font-size="12" >Connect GitHub data to display your four latest public repositories.</text>
-
+  
 </svg>
