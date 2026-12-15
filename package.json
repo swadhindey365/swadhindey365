@@ -1,0 +1,71 @@
+{
+  "profile": {
+    "username": "swadhindey365",
+    "name": "SWADHIN",
+    "role": "CSE student · AI & Machine Learning enthusiast · aspiring researcher",
+    "tagline": "Learning, experimenting, building.",
+    "location": "Bangladesh",
+    "university": "Daffodil International University",
+    "year": "3rd year",
+    "status": "Currently: Transformer vs CNN research"
+  },
+  "about": [
+    { "message": "building practical projects with image datasets and ML experiments", "date": "today" },
+    { "message": "learning CNNs, Vision Transformers and Explainable AI", "date": "this week" },
+    { "message": "exploring research in Deep Learning and Computer Vision", "date": "last month" },
+    { "message": "studying CSE at Daffodil International University, now in 3rd year", "date": "3rd year" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "siPython" },
+    { "name": "PyTorch", "icon": "siPytorch" },
+    { "name": "TensorFlow", "icon": "siTensorflow" },
+    { "name": "Keras", "icon": "siKeras" },
+    { "name": "scikit-learn", "icon": "siScikitlearn" },
+    { "name": "NumPy", "icon": "siNumpy" },
+    { "name": "Pandas", "icon": "siPandas" },
+    { "name": "OpenCV", "icon": "siOpencv" },
+    { "name": "Matplotlib", "icon": "siMatplotlib" },
+    { "name": "Jupyter", "icon": "siJupyter" },
+    { "name": "Kaggle", "icon": "siKaggle" },
+    { "name": "Google Colab", "icon": "siGooglecolab" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "GitHub", "icon": "siGithub" },
+    { "name": "VS Code", "icon": "siVisualstudiocode" },
+    { "name": "Linux", "icon": "siLinux" }
+  ],
+  "interests": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Deep Learning",
+    "Computer Vision",
+    "Explainable AI"
+  ],
+  "links": [
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/swadhin-chandra-dey/", "icon": "siLinkedin" },
+    { "label": "GitHub", "url": "https://github.com/swadhindey365", "icon": "siGithub" },
+    { "label": "Facebook", "url": "https://www.facebook.com/SwadhinChandraDey01", "icon": "siFacebook" },
+    { "label": "Email", "url": "mailto:swadhindey365@gmail.com", "icon": "mail" }
+  ],
+  "colors": {
+    "light": {
+      "card": "#F3F8F1",
+      "border": "#CFE3D2",
+      "text": "#0B1F10",
+      "muted": "#52705A",
+      "squares": ["#E1EEE3", "#B7E4BF", "#6FCF86", "#16A34A", "#0B6B2E"],
+      "accent": "#16A34A",
+      "accentSoft": "#B7E4BF",
+      "gridEmpty": "#E8F1E8"
+    },
+    "dark": {
+      "card": "#0A140D",
+      "border": "#1B2E1F",
+      "text": "#EEF8F0",
+      "muted": "#8FAE97",
+      "squares": ["#0F1F14", "#0D4A22", "#166B34", "#22C55E", "#6EF59B"],
+      "accent": "#22C55E",
+      "accentSoft": "#166B34",
+      "gridEmpty": "#102017"
+    }
+  }
+}
