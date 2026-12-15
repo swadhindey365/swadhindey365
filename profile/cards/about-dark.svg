@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="365" viewBox="0 0 1280 365" role="img" aria-labelledby="title desc">
+  <title id="title">About — git log graph</title><desc id="desc">Animated square-grid GitHub profile card for SWADHIN.</desc>
+
+  <style>
+    text { font-family: JetBrains Mono, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+    .sq { transform-box: fill-box; transform-origin: center; animation: square-cycle 12s linear infinite; animation-delay: var(--delay, 0s); }
+    .pop { transform-box: fill-box; transform-origin: center; animation: pop-cycle 12s linear infinite; animation-delay: var(--delay, 0s); }
+    .flip { transform-box: fill-box; transform-origin: center; transform-style: preserve-3d; animation: flip-cycle 12s linear infinite; animation-delay: var(--delay, 0s); }
+    .drop { transform-box: fill-box; transform-origin: center; animation: drop-cycle 12s cubic-bezier(.2,.7,.2,1) infinite; animation-delay: var(--delay, 0s); }
+    .cursor { animation: blink 1s steps(2, start) infinite; }
+    .pulse { animation: pulse 1.8s ease-in-out infinite; }
+    .sweep { animation: sweep 5.2s ease-in-out infinite; }
+    .branch { stroke-dasharray: 520; stroke-dashoffset: 520; animation: branch-draw 12s ease-out infinite; }
+    @keyframes square-cycle {
+      0%, 4% { opacity: 0; transform: scale(.48); }
+      24%, 79% { opacity: 1; transform: scale(1); }
+      89%, 100% { opacity: 0; transform: scale(.48); }
+    }
+    @keyframes pop-cycle {
+      0%, 5% { opacity: 0; transform: scale(.35); }
+      30%, 80% { opacity: 1; transform: scale(1); }
+      90%, 100% { opacity: 0; transform: scale(.35); }
+    }
+    @keyframes flip-cycle {
+      0%, 5% { opacity: 0; transform: perspective(300px) rotateY(88deg) scale(.88); }
+      30%, 80% { opacity: 1; transform: perspective(300px) rotateY(0) scale(1); }
+      90%, 100% { opacity: 0; transform: perspective(300px) rotateY(-88deg) scale(.88); }
+    }
+    @keyframes drop-cycle {
+      0%, 5% { opacity: 0; transform: translateY(-22px) scale(.92); }
+      25%, 80% { opacity: 1; transform: translateY(0) scale(1); }
+      90%, 100% { opacity: 0; transform: translateY(12px) scale(.92); }
+    }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: .45; transform: scale(.85); } 50% { opacity: 1; transform: scale(1.12); } }
+    @keyframes sweep { 0%, 18% { transform: translateX(-450px); opacity: 0; } 35% { opacity: .55; } 64% { transform: translateX(740px); opacity: 0; } 100% { transform: translateX(740px); opacity: 0; } }
+    @keyframes branch-draw { 0%, 6% { stroke-dashoffset: 520; } 34%, 82% { stroke-dashoffset: 0; } 92%, 100% { stroke-dashoffset: 520; } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .sq, .pop, .flip, .drop { opacity: 1 !important; transform: none !important; }
+      .branch { stroke-dashoffset: 0 !important; }
+      .cursor, .pulse { opacity: 1 !important; }
+    }
+  </style>
+  <rect width="1280" height="365" rx="12" fill="#0A140D" stroke="#1B2E1F" stroke-width="2"/>
+
+    <text x="42" y="54" fill="#EEF8F0" font-size="20" >ABOUT  /  git log --graph</text>
+    <text x="42" y="82" fill="#8FAE97" font-size="12" >A short commit history of what I am learning and building.</text>
+    <path class="branch" d="M64 112 V326" fill="none" stroke="#22C55E" stroke-width="3" stroke-linecap="round"/>
+
+      <rect x="58" y="126" width="12" height="12" rx="2" fill="#0A140D" stroke="#22C55E" stroke-width="3"/>
+      <text x="110" y="136" fill="#22C55E" font-size="13">ee6bef6</text>
+      <text x="194" y="136" fill="#EEF8F0" font-size="14">building practical projects with image datasets and ML experiments</text>
+      <text x="1125" y="136" text-anchor="end" fill="#8FAE97" font-size="11">TODAY</text>
+      <text x="110" y="153" fill="#8FAE97" font-size="10">(HEAD -&gt; main)</text>
+
+      <rect x="58" y="179" width="12" height="12" rx="2" fill="#0A140D" stroke="#22C55E" stroke-width="3"/>
+      <text x="110" y="189" fill="#22C55E" font-size="13">ecd1162</text>
+      <text x="194" y="189" fill="#EEF8F0" font-size="14">learning CNNs, Vision Transformers and Explainable AI</text>
+      <text x="1125" y="189" text-anchor="end" fill="#8FAE97" font-size="11">THIS WEEK</text>
+
+
+      <rect x="58" y="232" width="12" height="12" rx="2" fill="#0A140D" stroke="#22C55E" stroke-width="3"/>
+      <text x="110" y="242" fill="#22C55E" font-size="13">701675e</text>
+      <text x="194" y="242" fill="#EEF8F0" font-size="14">exploring research in Deep Learning and Computer Vision</text>
+      <text x="1125" y="242" text-anchor="end" fill="#8FAE97" font-size="11">LAST MONTH</text>
+
+
+      <rect x="58" y="285" width="12" height="12" rx="2" fill="#0A140D" stroke="#22C55E" stroke-width="3"/>
+      <text x="110" y="295" fill="#22C55E" font-size="13">f3624aa</text>
+      <text x="194" y="295" fill="#EEF8F0" font-size="14">studying CSE at Daffodil International University, now in 3rd year</text>
+      <text x="1125" y="295" text-anchor="end" fill="#8FAE97" font-size="11">3RD YEAR</text>
+
+
+    <rect x="42" y="326" width="11" height="11" rx="2" fill="#22C55E" class="pulse"/>
+    <text x="64" y="337" fill="#22C55E" font-size="12" >Currently: Transformer vs CNN research</text>
+    <text x="1192" y="337" fill="#8FAE97" font-size="10" text-anchor="end" letter-spacing="1">WORKING TREE: CLEAN</text>
+
+</svg>

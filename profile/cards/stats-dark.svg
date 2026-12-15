@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="630" height="340" viewBox="0 0 630 340" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub activity statistics</title><desc id="desc">Animated square-grid GitHub profile card for SWADHIN.</desc>
+
+  <style>
+    text { font-family: JetBrains Mono, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+    .sq { transform-box: fill-box; transform-origin: center; animation: square-cycle 12s linear infinite; animation-delay: var(--delay, 0s); }
+    .pop { transform-box: fill-box; transform-origin: center; animation: pop-cycle 12s linear infinite; animation-delay: var(--delay, 0s); }
+    .flip { transform-box: fill-box; transform-origin: center; transform-style: preserve-3d; animation: flip-cycle 12s linear infinite; animation-delay: var(--delay, 0s); }
+    .drop { transform-box: fill-box; transform-origin: center; animation: drop-cycle 12s cubic-bezier(.2,.7,.2,1) infinite; animation-delay: var(--delay, 0s); }
+    .cursor { animation: blink 1s steps(2, start) infinite; }
+    .pulse { animation: pulse 1.8s ease-in-out infinite; }
+    .sweep { animation: sweep 5.2s ease-in-out infinite; }
+    .branch { stroke-dasharray: 520; stroke-dashoffset: 520; animation: branch-draw 12s ease-out infinite; }
+    @keyframes square-cycle {
+      0%, 4% { opacity: 0; transform: scale(.48); }
+      24%, 79% { opacity: 1; transform: scale(1); }
+      89%, 100% { opacity: 0; transform: scale(.48); }
+    }
+    @keyframes pop-cycle {
+      0%, 5% { opacity: 0; transform: scale(.35); }
+      30%, 80% { opacity: 1; transform: scale(1); }
+      90%, 100% { opacity: 0; transform: scale(.35); }
+    }
+    @keyframes flip-cycle {
+      0%, 5% { opacity: 0; transform: perspective(300px) rotateY(88deg) scale(.88); }
+      30%, 80% { opacity: 1; transform: perspective(300px) rotateY(0) scale(1); }
+      90%, 100% { opacity: 0; transform: perspective(300px) rotateY(-88deg) scale(.88); }
+    }
+    @keyframes drop-cycle {
+      0%, 5% { opacity: 0; transform: translateY(-22px) scale(.92); }
+      25%, 80% { opacity: 1; transform: translateY(0) scale(1); }
+      90%, 100% { opacity: 0; transform: translateY(12px) scale(.92); }
+    }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: .45; transform: scale(.85); } 50% { opacity: 1; transform: scale(1.12); } }
+    @keyframes sweep { 0%, 18% { transform: translateX(-450px); opacity: 0; } 35% { opacity: .55; } 64% { transform: translateX(740px); opacity: 0; } 100% { transform: translateX(740px); opacity: 0; } }
+    @keyframes branch-draw { 0%, 6% { stroke-dashoffset: 520; } 34%, 82% { stroke-dashoffset: 0; } 92%, 100% { stroke-dashoffset: 520; } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .sq, .pop, .flip, .drop { opacity: 1 !important; transform: none !important; }
+      .branch { stroke-dashoffset: 0 !important; }
+      .cursor, .pulse { opacity: 1 !important; }
+    }
+  </style>
+  <rect width="630" height="340" rx="12" fill="#0A140D" stroke="#1B2E1F" stroke-width="2"/>
+  <text x="26" y="48" fill="#EEF8F0" font-size="18" >GITHUB STATS</text><text x="485" y="47" fill="#8FAE97" font-size="10" >LAST 365 DAYS</text><text x="56.5" y="85" text-anchor="middle" fill="#EEF8F0" font-size="20">7</text><rect class="drop" x="37" y="266" width="39" height="39" rx="3" fill="#0D4A22" style="--delay:0.000s" /><rect class="drop" x="37" y="248" width="39" height="39" rx="3" fill="#0D4A22" style="--delay:0.076s" /><rect class="drop" x="37" y="230" width="39" height="39" rx="3" fill="#0D4A22" style="--delay:0.151s" /><rect class="drop" x="37" y="212" width="39" height="39" rx="3" fill="#166B34" style="--delay:0.227s" /><rect class="drop" x="37" y="194" width="39" height="39" rx="3" fill="#166B34" style="--delay:0.302s" /><rect class="drop" x="37" y="176" width="39" height="39" rx="3" fill="#166B34" style="--delay:0.378s" /><rect class="drop" x="37" y="158" width="39" height="39" rx="3" fill="#22C55E" style="--delay:0.453s" /><rect class="drop" x="37" y="140" width="39" height="39" rx="3" fill="#22C55E" style="--delay:0.529s" /><rect class="drop" x="37" y="122" width="39" height="39" rx="3" fill="#22C55E" style="--delay:0.604s" /><rect class="drop" x="37" y="104" width="39" height="39" rx="3" fill="#6EF59B" style="--delay:0.680s" /><text x="56.5" y="310" text-anchor="middle" fill="#8FAE97" font-size="9">COMMITS</text><text x="172.5" y="229" text-anchor="middle" fill="#EEF8F0" font-size="20">0</text><rect class="drop" x="153" y="266" width="39" height="39" rx="3" fill="#0D4A22" style="--delay:0.831s" /><rect class="drop" x="153" y="248" width="39" height="39" rx="3" fill="#6EF59B" style="--delay:0.906s" /><text x="172.5" y="310" text-anchor="middle" fill="#8FAE97" font-size="9">PULL REQUESTS</text><text x="288.5" y="229" text-anchor="middle" fill="#EEF8F0" font-size="20">0</text><rect class="drop" x="269" y="266" width="39" height="39" rx="3" fill="#0D4A22" style="--delay:1.661s" /><rect class="drop" x="269" y="248" width="39" height="39" rx="3" fill="#6EF59B" style="--delay:1.737s" /><text x="288.5" y="310" text-anchor="middle" fill="#8FAE97" font-size="9">ISSUES</text><text x="404.5" y="229" text-anchor="middle" fill="#EEF8F0" font-size="20">0</text><rect class="drop" x="385" y="266" width="39" height="39" rx="3" fill="#0D4A22" style="--delay:2.492s" /><rect class="drop" x="385" y="248" width="39" height="39" rx="3" fill="#6EF59B" style="--delay:2.567s" /><text x="404.5" y="310" text-anchor="middle" fill="#8FAE97" font-size="9">STARS</text><text x="520.5" y="103" text-anchor="middle" fill="#EEF8F0" font-size="20">6</text><rect class="drop" x="501" y="266" width="39" height="39" rx="3" fill="#0D4A22" style="--delay:3.322s" /><rect class="drop" x="501" y="248" width="39" height="39" rx="3" fill="#0D4A22" style="--delay:3.398s" /><rect class="drop" x="501" y="230" width="39" height="39" rx="3" fill="#0D4A22" style="--delay:3.473s" /><rect class="drop" x="501" y="212" width="39" height="39" rx="3" fill="#166B34" style="--delay:3.549s" /><rect class="drop" x="501" y="194" width="39" height="39" rx="3" fill="#166B34" style="--delay:3.624s" /><rect class="drop" x="501" y="176" width="39" height="39" rx="3" fill="#166B34" style="--delay:3.700s" /><rect class="drop" x="501" y="158" width="39" height="39" rx="3" fill="#22C55E" style="--delay:3.776s" /><rect class="drop" x="501" y="140" width="39" height="39" rx="3" fill="#22C55E" style="--delay:3.851s" /><rect class="drop" x="501" y="122" width="39" height="39" rx="3" fill="#6EF59B" style="--delay:3.927s" /><text x="520.5" y="310" text-anchor="middle" fill="#8FAE97" font-size="9">REPOS</text>
+</svg>
