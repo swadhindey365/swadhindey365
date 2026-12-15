@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SWADHIN — GitHub profile card preview</title>
+  <style>
+    :root { color-scheme: light; --page:#e9f0e8; --ink:#17301d; --muted:#587360; --panel:#f7fbf6; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:32px 20px 60px; background:var(--page); color:var(--ink); font-family:Inter,system-ui,sans-serif; }
+    main { width:min(1280px,100%); margin:0 auto; }
+    h1 { margin:42px 0 16px; font:700 13px/1.2 ui-monospace,monospace; letter-spacing:.18em; }
+    .theme { padding:22px; margin:0 0 38px; border:1px solid #bfd6c3; border-radius:16px; background:var(--panel); box-shadow:0 16px 44px #12331a12; }
+    .theme.dark { background:#07100a; border-color:#1b3924; color:#eef8f0; }
+    .theme.dark h1 { color:#9cbea4; }
+    .full { display:block; width:100%; height:auto; margin:0 0 12px; border-radius:12px; }
+    .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin:0 0 12px; }
+    .links { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin:0 0 12px; }
+    img { display:block; width:100%; height:auto; }
+    .dark img { color-scheme:dark; }
+    .caption { margin:0 0 10px; color:var(--muted); font:11px ui-monospace,monospace; letter-spacing:.08em; }
+    .dark .caption { color:#8fae97; }
+    .note { margin:10px 0 0; color:#64796a; font:12px/1.6 ui-monospace,monospace; }
+    @media (max-width:760px) { .pair { grid-template-columns:1fr; } .links { grid-template-columns:repeat(2,minmax(0,1fr)); } .theme { padding:10px; } }
+    @media (prefers-reduced-motion:reduce) { * { animation:none!important; transition:none!important; } }
+  </style>
+</head>
+<body>
+<main>
+  <p class="note">README-width preview · 1280px canvas · light and dark rendered independently</p>
+  <section class="theme light">
+    <h1>LIGHT MODE</h1>
+    <img class="full" src="profile/cards/header-light.svg" alt="Light mode header">
+    <img class="full" src="profile/cards/about-light.svg" alt="Light mode About git log card">
+    <img class="full" src="profile/cards/divider-light.svg" alt="Animated green square divider">
+    <img class="full" src="profile/cards/interests-light.svg" alt="Light mode interests card">
+    <img class="full" src="profile/cards/stack-light.svg" alt="Light mode 16 tool stack">
+    <div class="pair">
+      <img src="profile/cards/stats-light.svg" alt="Light mode statistics card">
+      <img src="profile/cards/languages-light.svg" alt="Light mode languages card">
+    </div>
+    <img class="full" src="profile/cards/streak-light.svg" alt="Light mode contributions and streak card">
+    <img class="full" src="profile/cards/projects-heading-light.svg" alt="Projects heading">
+    <img class="full" src="profile/cards/projects-empty-light.svg" alt="Project data fetch reminder">
+    <div class="links">
+      <img src="profile/cards/link-1-light.svg" alt="LinkedIn link card">
+      <img src="profile/cards/link-2-light.svg" alt="GitHub link card">
+      <img src="profile/cards/link-3-light.svg" alt="Facebook link card">
+      <img src="profile/cards/link-4-light.svg" alt="Email link card">
+    </div>
+    <img class="full" src="profile/cards/footer-light.svg" alt="Git push footer">
+  </section>
+
+  <section class="theme dark">
+    <h1>DARK MODE</h1>
+    <img class="full" src="profile/cards/header-dark.svg" alt="Dark mode header">
+    <img class="full" src="profile/cards/about-dark.svg" alt="Dark mode About git log card">
+    <img class="full" src="profile/cards/divider-dark.svg" alt="Animated green square divider">
+    <img class="full" src="profile/cards/interests-dark.svg" alt="Dark mode interests card">
+    <img class="full" src="profile/cards/stack-dark.svg" alt="Dark mode 16 tool stack">
+    <div class="pair">
+      <img src="profile/cards/stats-dark.svg" alt="Dark mode statistics card">
+      <img src="profile/cards/languages-dark.svg" alt="Dark mode languages card">
+    </div>
+    <img class="full" src="profile/cards/streak-dark.svg" alt="Dark mode contributions and streak card">
+    <img class="full" src="profile/cards/projects-heading-dark.svg" alt="Projects heading">
+    <img class="full" src="profile/cards/projects-empty-dark.svg" alt="Project data fetch reminder">
+    <div class="links">
+      <img src="profile/cards/link-1-dark.svg" alt="LinkedIn link card">
+      <img src="profile/cards/link-2-dark.svg" alt="GitHub link card">
+      <img src="profile/cards/link-3-dark.svg" alt="Facebook link card">
+      <img src="profile/cards/link-4-dark.svg" alt="Email link card">
+    </div>
+    <img class="full" src="profile/cards/footer-dark.svg" alt="Git push footer">
+  </section>
+</main>
+</body>
+</html>
